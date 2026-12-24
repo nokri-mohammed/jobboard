@@ -1,0 +1,8 @@
+﻿id;nome;ordine;colore
+S1;Da preventivare;1;#8a8f98
+S2;Preventivato;2;#4c7fd1
+S3;Approvato;3;#2f9e8f
+S4;In corso;4;#d08a1e
+S5;Sospeso;5;#8e6bbf
+S6;Completato;6;#3f9a52
+S7;Perso;7;#b4544f

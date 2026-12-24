@@ -1,0 +1,5 @@
+﻿id;cliente;titolo;descrizione;stato;priorita;importo;responsabile;inizio;fine;note
+L1;Condominio Le Querce;Rifacimento tetto;Sostituzione guaina e coppi;S4;Alta;18500;P1;2026-12-01;2027-01-15;
+L2;Sig.ra Bianchi Inventata;Pratica catastale;;S1;Media;;;;;Richiamare a gennaio
+L3;Officina Finta S.r.l.;Certificazione impianto;;S2;Bassa;1200;P2;;;
+L4;Bar Immaginario;Ampliamento dehors;"Disegni; permessi comunali";S3;Media;9400;P2;2027-01-11;2027-02-26;
